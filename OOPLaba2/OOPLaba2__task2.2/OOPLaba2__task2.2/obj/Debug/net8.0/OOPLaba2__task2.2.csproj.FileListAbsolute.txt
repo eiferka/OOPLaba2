@@ -1,0 +1,14 @@
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\bin\Debug\net8.0\OOPLaba2__task2.2.exe
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\bin\Debug\net8.0\OOPLaba2__task2.2.deps.json
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\bin\Debug\net8.0\OOPLaba2__task2.2.runtimeconfig.json
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\bin\Debug\net8.0\OOPLaba2__task2.2.dll
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\bin\Debug\net8.0\OOPLaba2__task2.2.pdb
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.AssemblyInfoInputs.cache
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.AssemblyInfo.cs
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.csproj.CoreCompileInputs.cache
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.dll
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\refint\OOPLaba2__task2.2.dll
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.pdb
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\OOPLaba2__task2.2.genruntimeconfig.cache
+D:\Денис Пугно\Программирование\OOP\OOPLaba2\OOPLaba2__task2.2\OOPLaba2__task2.2\obj\Debug\net8.0\ref\OOPLaba2__task2.2.dll
